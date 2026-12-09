@@ -4,8 +4,8 @@
 ## Участники и ветки
 | Кто | Часть | Ветка | Файлы |
 |---|---|---|---|
-| Добродеева Мария Сергеевна (лид) | Каркас, бриф, README | `feature/brief` | `index.html`, `index.js`, `README.md` (+ общие `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`) |
-| Балабан Альбина Станиславовна | Цвет | `feature/color` | `color.html`, `color.js`, `color.css` |
+| Балабан Альбина Станиславовна | Каркас, бриф, README | `feature/brief` | `index.html`, `index.js`, `README.md` (+ общие `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`) |
+| Добродеева Мария Сергеевна (лид) | Цвет | `feature/color` | `color.html`, `color.js`, `color.css` |
 | Коробова Диана Игоревна | Типографика | `feature/typography` | `typography.html`, `typography.js`, `typography.css` |
 | Родченков Кирилл Сергеевич | Постер и карточка соцсетей | `feature/layouts` | `layouts.html`, `layouts.js`, `mockups.js`, `mockups.css` |
 | Селезнев Александр Ярославович | Итог и печать | `feature/book` | `book.html`, `book.js`, `book.css` |
@@ -17,7 +17,7 @@
 `name, slogan, audience, goal, character, paletteId, fontId, fontSize, fontWeight, layoutId, previewText` — списки палитр, шрифтов и композиций в `data.js`, чтение и запись в `state.js`.
 
 ## Порядок Git
-1. Лид кладёт в `main` общий каркас: `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`.
+1. Владелец кладёт в `main` общий каркас: `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`.
 2. Каждый клонирует репозиторий, создаёт свою ветку от `main`, добавляет **только свои файлы**, делает коммиты под своим именем, `push`, открывает PR.
 3. Лид сливает PR (лучше merge commit). Порядок: цвет, типографика, макеты, затем итог (он использует `mockups.js`), затем бриф лида. Работу лида проверяет другой участник.
 4. Pages: опубликовать ветку `main`.
