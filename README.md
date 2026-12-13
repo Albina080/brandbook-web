@@ -4,7 +4,7 @@
 ## Участники и ветки
 | Кто | Часть | Ветка | Файлы |
 |---|---|---|---|
-| Балабан Альбина Станиславовна | Каркас, бриф, README | `feature/brief` | `index.html`, `index.js`, `README.md` (+ общие `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`) |
+| Балабан Альбина Станиславовна | Каркас, бриф, README | `main` | `index.html`, `index.js`, `README.md` (+ общие `common.css`, `data.js`, `state.js`, `storage.js`, `ui.js`) |
 | Добродеева Мария Сергеевна (лид) | Цвет | `feature/color` | `color.html`, `color.js`, `color.css` |
 | Коробова Диана Игоревна | Типографика | `feature/typography` | `typography.html`, `typography.js`, `typography.css` |
 | Родченков Кирилл Сергеевич | Постер и карточка соцсетей | `feature/layouts` | `layouts.html`, `layouts.js`, `mockups.js`, `mockups.css` |
