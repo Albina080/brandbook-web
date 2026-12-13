@@ -14,3 +14,4 @@ if($('t-text').value!==s.previewText)$('t-text').value=s.previewText;
 $('t-size').value=s.fontSize;$('t-weight').value=s.fontWeight;$('o-size').textContent=s.fontSize+' px';$('o-weight').textContent=s.fontWeight;
 $('tp-main').textContent=s.previewText.trim()||'Введите текст для пробы';$('tp-name').textContent=nameOf(s)+' — '+sloganOf(s)}
 subscribe(render);render(getState());
+
