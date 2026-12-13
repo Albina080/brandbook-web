@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Шрифт — Потеплеет</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="typography.css"></head><body><header id="site-header"></header><main id="main" class="page">
+<h1 class="page-title">3. Типографика</h1><p class="lead">Выберите шрифт, введите свой текст и подберите размер и насыщенность. Эти настройки применятся и к макетам.</p>
+<div class="grid-2"><div><fieldset class="choices"><legend>Шрифт (с кириллицей)</legend><div class="choices__list" id="fonts"></div></fieldset>
+<div class="field"><label for="t-text">Свой текст для пробы</label><input id="t-text" maxlength="80"></div>
+<div class="field"><label for="t-size">Размер: <output id="o-size"></output></label><input type="range" id="t-size"></div>
+<div class="field"><label for="t-weight">Насыщенность: <output id="o-weight"></output></label><input type="range" id="t-weight"></div></div>
+<section class="panel" aria-labelledby="pt"><h2 class="section-title" id="pt">Предпросмотр</h2><div class="tp" id="tp"><p class="tp__main" id="tp-main"></p><p class="tp__name" id="tp-name"></p><p class="tp__abc" aria-hidden="true">АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ абвгдеёжзийклмнопрстуфхцчшщъыьэюя 0123456789</p></div></section></div>
+<p><a class="btn btn--primary" href="layouts.html">Дальше: макеты →</a></p>
+</main><footer id="site-footer" class="site-footer no-print"></footer><script type="module" src="typography.js"></script></body></html>
