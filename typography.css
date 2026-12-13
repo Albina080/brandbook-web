@@ -1,0 +1,4 @@
+.tp{padding:20px;border-radius:20px;background:var(--b-bg);color:var(--b-text);font-family:var(--b-font);font-weight:var(--b-weight);border:2px solid var(--c-ink)}
+.tp p{margin:0 0 .6em;overflow-wrap:anywhere}.tp__main{font-size:var(--b-size);line-height:1.15}
+.tp__name{font-size:calc(var(--b-size)*.5)}.tp__abc{font-size:1rem;font-weight:400}
+.field input[type=range]{padding:0;border:0;background:none;min-height:32px;accent-color:var(--c-ink)}
